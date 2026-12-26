@@ -33,10 +33,7 @@ export type Subscriber<Context> = {
 export type Resolvers<Context> = {
   [typeName: string]: {
     [fieldName: string]:
-      | Resolver<Context>
-      | Subscriber<Context>
-      | string
-      | number;
+      Resolver<Context> | Subscriber<Context> | string | number;
   };
 };
 
